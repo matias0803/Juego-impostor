@@ -1,0 +1,19 @@
+{
+  "name": "impostorsecta",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "dev": "vite",             
+  "build": "vite build",     
+  "start": "node src/server.js" 
+},
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.1"
+  }
+}
